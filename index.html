@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Anisa ♡ My Healing Diary</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+
+:root {
+  --pink:#ff8fab;
+  --soft:#fff0f5;
+  --blush:#ffd1dc;
+  --deep:#c94f78;
+  --text:#714354;
+  --white:#fffafd;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#fff0f5,#ffe1eb,#fff8fb);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  padding:25px 15px 45px;
+  overflow-x:hidden;
+}
+body:before{
+  content:"♡";
+  position:fixed;
+  font-size:250px;
+  color:#ffffff55;
+  top:20px;right:-55px;
+  pointer-events:none;
+}
+.container{max-width:850px;margin:auto;position:relative}
+header{text-align:center;margin:15px 0 25px}
+.eyebrow{
+  display:inline-block;
+  background:#fff9;
+  border:1px solid #ffd1dc;
+  border-radius:30px;
+  padding:8px 17px;
+  font-size:11px;
+  letter-spacing:2px;
+  color:var(--deep);
+}
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(32px,7vw,54px);
+  margin:15px 0 8px;
+  color:#b94c72;
+}
+.subtitle{font-size:13px;color:#a66b80}
+.decor{font-size:23px;margin-top:12px;letter-spacing:8px}
+.progress-wrap{
+  height:6px;background:#fff9;border-radius:20px;
+  margin:20px 0 25px;overflow:hidden;
+}
+.progress{
+  height:100%;width:6.67%;background:var(--pink);
+  border-radius:20px;transition:.3s;
+}
+.page{
+  display:none;
+  background:#fffafc;
+  border:1px solid #ffdce6;
+  border-radius:25px;
+  padding:clamp(24px,6vw,48px);
+  min-height:390px;
+  box-shadow:0 12px 35px #d875951c;
+  animation:fade .4s ease;
+}
+.page.active{display:block}
+@keyframes fade{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.page-no{
+  color:#d77d99;font-size:11px;
+  letter-spacing:3px;text-transform:uppercase;
+}
+.page h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(25px,5vw,35px);
+  color:#b94c72;
+  margin:13px 0 12px;
+}
+.intro{font-size:13px;line-height:1.8;color:#a16c7e;margin-bottom:25px}
+.quote{
+  background:#fff0f5;
+  border-left:3px solid var(--pink);
+  border-radius:5px 16px 16px 5px;
+  padding:17px 19px;
+  margin:13px 0;
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+  line-height:1.65;
+  color:#85485e;
+}
+.quote small{
+  display:block;font-family:'DM Sans',sans-serif;
+  font-size:10px;letter-spacing:1.5px;
+  color:#d17c98;margin-top:9px;
+}
+.note{
+  margin-top:22px;padding:15px;
+  border:1px dashed #f2afc2;border-radius:15px;
+  font-size:12px;line-height:1.8;color:#a16c7e;
+  background:#fffafd;
+}
+.nav{
+  display:flex;justify-content:space-between;
+  gap:12px;margin-top:22px;
+}
+button{
+  border:0;border-radius:30px;padding:12px 22px;
+  background:var(--pink);color:white;
+  font-family:'DM Sans',sans-serif;font-weight:700;
+  cursor:pointer;transition:.2s;
+}
+button:hover{transform:translateY(-2px);background:#e87597}
+button:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.counter{text-align:center;font-size:11px;color:#bd7890;margin-top:15px}
+footer{text-align:center;font-size:11px;color:#bd8296;margin-top:28px;line-height:2}
+.heart{color:#e77d9d}
+@media(max-width:500px){
+  .page{min-height:430px}
+  .quote{font-size:15px}
+  button{padding:11px 17px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <div class="eyebrow">୨୧ A LITTLE SCRAPBOOK OF LIFE ୨୧</div>
+  <h1>Dear Anisa ♡</h1>
+  <p class="subtitle">for the girl who keeps growing, healing, and glowing.</p>
+  <div class="decor">🎀 ♡ 🌷 ♡ 🦢</div>
+</header>
+
+<div class="progress-wrap"><div class="progress" id="progress"></div></div>
+
+<!-- PAGE 1 -->
+<section class="page active">
+  <div class="page-no">Page 01 — A Letter to Myself</div>
+  <h2>Dear, My Future Self</h2>
+  <p class="intro">Untuk diriku yang sedang menjalani hidup, satu hari demi satu hari.</p>
+  <div class="quote">"Dear me, one day you will look back and realize that every little step was taking you somewhere beautiful."<small>— A NOTE TO MYSELF</small></div>
+  <div class="quote">Aku mungkin belum punya semuanya sekarang, but I believe that someday, everything I've prayed for will find its way to me.</div>
+  <div class="quote">"I am not behind. I am simply growing at my own pace."</div>
+  <div class="note">♡ Jangan terlalu keras pada diri sendiri. Kamu masih punya banyak waktu untuk belajar, mencoba, gagal, dan tumbuh.</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <div class="page-no">Page 02 — Future Dreams</div>
+  <h2>My Future Is Waiting</h2>
+  <p class="intro">Masa depan bukan sesuatu yang harus ditakuti. It's a beautiful story that I haven't written yet.</p>
+  <div class="quote">"One day, I will live the life that the younger version of me used to dream about."</div>
+  <div class="quote">Jangan berhenti hanya karena jalannya terasa panjang. Beautiful things take time, and so does becoming someone you're proud of.</div>
+  <div class="quote">"My future deserves the effort that my present self is making."</div>
+  <div class="quote">Aku ingin sukses bukan untuk membuktikan sesuatu kepada orang lain, tetapi untuk membahagiakan diriku sendiri dan orang-orang yang kusayangi.</div>
+  <div class="note">♡ Keep going. Your future is worth every little effort you make today.</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <div class="page-no">Page 03 — Becoming Stronger</div>
+  <h2>Look How Far I've Come</h2>
+  <p class="intro">Ternyata aku sudah melewati banyak hal yang dulu kupikir tidak akan sanggup kulewati.</p>
+  <div class="quote">"I survived my difficult days, and now I know that I am stronger than I thought."</div>
+  <div class="quote">Tidak semua perjuangan harus terlihat. Sometimes, simply getting up and trying again is already an achievement.</div>
+  <div class="quote">"I am proud of the person I am becoming, even if nobody notices the progress."</div>
+  <div class="quote">Dulu aku sering meragukan diriku sendiri. Sekarang aku belajar bahwa aku juga pantas mendapatkan kesempatan untuk berhasil.</div>
+  <div class="note">♡ Jangan lupa menghargai dirimu yang tetap berusaha meskipun prosesnya tidak selalu mudah.</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <div class="page-no">Page 04 — Healing Era</div>
+  <h2>It's My Healing Era</h2>
+  <p class="intro">Tidak apa-apa kalau prosesnya pelan. Healing is not a race.</p>
+  <div class="quote">"I don't need to rush my healing. I deserve patience, peace, and kindness."</div>
+  <div class="quote">Aku tidak lagi memaksa diriku untuk selalu terlihat baik-baik saja. I'm learning to accept every feeling and let it pass.</div>
+  <div class="quote">"Some chapters hurt, but they don't get to define my whole story."</div>
+  <div class="quote">Pelan-pelan aku belajar bahwa melepaskan bukan berarti kalah. Sometimes, letting go is how you choose yourself.</div>
+  <div class="note">♡ Kamu boleh punya hari yang berat tanpa menganggap seluruh hidupmu buruk.</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page">
+  <div class="page-no">Page 05 — After Breakup</div>
+  <h2>After Everything Ended</h2>
+  <p class="intro">Tentang sesuatu yang pernah berarti, tetapi sekarang sudah menjadi bagian dari masa lalu.</p>
+  <div class="quote">"I used to miss what we had. Now, I just wish myself a peaceful life."</div>
+  <div class="quote">Pernah sesakit itu, pernah sesedih itu. But look at me now, slowly learning how to smile without looking back.</div>
+  <div class="quote">"Some people become memories, and that's okay. Not everyone is meant to stay forever."</div>
+  <div class="quote">Aku tidak membenci masa lalu. Aku hanya tidak ingin tinggal di sana lagi.</div>
+  <div class="note">♡ Ada cerita yang cukup dikenang, tanpa harus diulang kembali.</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page">
+  <div class="page-no">Page 06 — Used to It</div>
+  <h2>It Doesn't Hurt Like Before</h2>
+  <p class="intro">Bukan karena tidak pernah sakit, tetapi karena sekarang aku sudah belajar hidup tanpanya.</p>
+  <div class="quote">"It feels strange how something that once meant everything can eventually become just a memory."</div>
+  <div class="quote">Dulu rasanya asing tanpa kabar, sekarang sudah biasa. Life goes on, and so do I.</div>
+  <div class="quote">"I got used to the silence, and surprisingly, I found peace in it."</div>
+  <div class="quote">Tidak lagi menunggu pesan, tidak lagi berharap cerita lama kembali. I'm finally comfortable with my own company.</div>
+  <div class="note">♡ Terbiasa bukan berarti tidak pernah peduli. Itu berarti hidupmu terus berjalan.</div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page">
+  <div class="page-no">Page 07 — Choosing Happiness</div>
+  <h2>I'm Happy Again</h2>
+  <p class="intro">Ternyata bahagia masih bisa ditemukan, bahkan setelah melewati cerita yang tidak mudah.</p>
+  <div class="quote">"I thought losing that chapter would ruin my story, but life had more beautiful pages waiting for me."</div>
+  <div class="quote">Sekarang aku bisa tertawa tanpa memikirkan masa lalu. And honestly, that feels amazing.</div>
+  <div class="quote">"My happiness no longer depends on who stays or who leaves."</div>
+  <div class="quote">Aku sedang menikmati hidupku sendiri. More laughter, more dreams, less overthinking.</div>
+  <div class="note">♡ Being happy again is not betrayal to your past. It's a gift to your present.</div>
+</section>
+
+<!-- PAGE 8 -->
+<section class="page">
+  <div class="page-no">Page 08 — Self Love</div>
+  <h2>Choosing Myself</h2>
+  <p class="intro">Aku juga pantas mendapatkan perhatian, kasih sayang, dan rasa hormat dari diriku sendiri.</p>
+  <div class="quote">"I am learning to give myself the love I kept waiting for."</div>
+  <div class="quote">Aku tidak harus menjadi sempurna untuk merasa cukup. I am worthy, even on my imperfect days.</div>
+  <div class="quote">"I choose peace over proving a point, and self-respect over temporary attention."</div>
+  <div class="quote">Mulai sekarang, aku ingin lebih sering mendengarkan diriku sendiri dan tidak mengabaikan kebahagiaanku.</div>
+  <div class="note">♡ Be gentle with yourself. You are still learning.</div>
+</section>
+
+<!-- PAGE 9 -->
+<section class="page">
+  <div class="page-no">Page 09 — Don't Compare</div>
+  <h2>My Own Timeline</h2>
+  <p class="intro">Tidak perlu membandingkan perjalanan hidupku dengan perjalanan orang lain.</p>
+  <div class="quote">"Someone else's success does not make my journey less beautiful."</div>
+  <div class="quote">Aku tidak terlambat. Aku hanya punya waktu dan jalan cerita yang berbeda.</div>
+  <div class="quote">"Bloom at your own pace. Even flowers don't all bloom at the same time."</div>
+  <div class="quote">Tidak harus sama seperti mereka. I just want to become a better version of myself.</div>
+  <div class="note">♡ Fokus pada langkahmu sendiri. Your journey is yours.</div>
+</section>
+
+<!-- PAGE 10 -->
+<section class="page">
+  <div class="page-no">Page 10 — Silent Growth</div>
+  <h2>Grow in Silence</h2>
+  <p class="intro">Tidak semua rencana harus diumumkan. Biarkan hasil dan proses berbicara pada waktunya.</p>
+  <div class="quote">"Work quietly, dream loudly, and let your growth speak for itself."</div>
+  <div class="quote">Aku tidak perlu menjelaskan semua rencanaku kepada semua orang. Some dreams are better protected in silence.</div>
+  <div class="quote">"Not every progress needs an audience."</div>
+  <div class="quote">Sedikit demi sedikit, aku sedang membangun kehidupan yang dulu hanya berani kubayangkan.</div>
+  <div class="note">♡ Keep your dreams close and your efforts consistent.</div>
+</section>
+
+<!-- PAGE 11 -->
+<section class="page">
+  <div class="page-no">Page 11 — Life Lessons</div>
+  <h2>Things Life Taught Me</h2>
+  <p class="intro">Beberapa hal baru bisa dimengerti setelah kita melewatinya sendiri.</p>
+  <div class="quote">"Not every goodbye is a loss. Sometimes, it is the beginning of a better direction."</div>
+  <div class="quote">Tidak semua yang kita inginkan harus menjadi milik kita. Sometimes, life has a different plan.</div>
+  <div class="quote">"I can't control everything, but I can control how I move forward."</div>
+  <div class="quote">Aku belajar bahwa ketenangan jauh lebih berharga daripada terus memikirkan sesuatu yang tidak bisa kuubah.</div>
+  <div class="note">♡ Take the lesson, leave the pain behind, and keep growing.</div>
+</section>
+
+<!-- PAGE 12 -->
+<section class="page">
+  <div class="page-no">Page 12 — Confidence</div>
+  <h2>Believe in Yourself</h2>
+  <p class="intro">Jangan mengecilkan kemampuanmu hanya karena kamu belum melihat hasilnya sekarang.</p>
+  <div class="quote">"I may not know exactly how, but I believe I can figure it out."</div>
+  <div class="quote">Aku punya hak untuk bermimpi besar, mencoba hal baru, dan menciptakan masa depan yang aku inginkan.</div>
+  <div class="quote">"Confidence is trusting yourself even when the next step feels uncertain."</div>
+  <div class="quote">Aku tidak harus selalu tahu jawabannya. I just need the courage to keep learning.</div>
+  <div class="note">♡ You are allowed to take up space, have dreams, and believe in yourself.</div>
+</section>
+
+<!-- PAGE 13 -->
+<section class="page">
+  <div class="page-no">Page 13 — Peaceful Life</div>
+  <h2>A Life Full of Peace</h2>
+  <p class="intro">Aku ingin hidup yang sederhana, penuh rasa syukur, dan jauh dari hal-hal yang menguras ketenangan.</p>
+  <div class="quote">"A peaceful life is also a successful life."</div>
+  <div class="quote">Aku ingin bangun pagi dengan hati yang ringan, menjalani hari dengan bahagia, dan tidur tanpa membawa terlalu banyak beban.</div>
+  <div class="quote">"Less drama, more gratitude. Less worrying, more living."</div>
+  <div class="quote">Tidak perlu hidup yang terlihat sempurna. I just want a life that feels right for me.</div>
+  <div class="note">♡ May your days be soft, your heart be calm, and your future be bright.</div>
+</section>
+
+<!-- PAGE 14 -->
+<section class="page">
+  <div class="page-no">Page 14 — Promises</div>
+  <h2>Promises to Myself</h2>
+  <p class="intro">Beberapa janji kecil untuk diriku sendiri, yang ingin terus kuingat.</p>
+  <div class="quote">"I promise to never give up on the dreams that make my heart feel alive."</div>
+  <div class="quote">Aku berjanji untuk tidak terus menyalahkan diri sendiri atas hal-hal yang sudah berlalu.</div>
+  <div class="quote">"I will celebrate small wins, forgive my mistakes, and keep choosing growth."</div>
+  <div class="quote">Aku akan belajar, mencoba, menikmati masa muda, dan membuat kenangan yang suatu hari akan kusyukuri.</div>
+  <div class="note">♡ Dear future me, I hope you are proud that I never stopped trying.</div>
+</section>
+
+<!-- PAGE 15 -->
+<section class="page">
+  <div class="page-no">Page 15 — The Happy Ending</div>
+  <h2>And I'm Still Blooming ♡</h2>
+  <p class="intro">Ini bukan akhir dari cerita. Ini hanya satu bagian kecil dari perjalanan panjang yang masih menunggu.</p>
+  <div class="quote">"I am no longer the girl who waits for yesterday to return. I am the girl who looks forward to tomorrow."</div>
+  <div class="quote">Terima kasih untuk diriku sendiri karena sudah bertahan, belajar, dan tetap punya harapan. I am happy to be here.</div>
+  <div class="quote">"My past made me wiser, my present makes me grateful, and my future makes me excited."</div>
+  <div class="quote">Aku pernah terluka, pernah kehilangan arah, tetapi sekarang aku memilih untuk tumbuh. The best is yet to come.</div>
+  <div class="note">♡ Dear Anisa, keep blooming. Your story is still beautiful, and there are so many lovely chapters ahead. 🎀</div>
+  <p style="text-align:center;margin-top:25px;color:#cf7794;font-family:'Playfair Display',serif;font-size:20px">The End? No, just a new beginning. ♡</p>
+</section>
+
+<div class="nav">
+  <button id="prev" onclick="changePage(-1)" disabled>← Previous</button>
+  <button id="next" onclick="changePage(1)">Next Page →</button>
+</div>
+<div class="counter" id="counter">Page 1 of 15</div>
+
+<footer>
+  made with ♡, pink dreams, and a little bit of courage.<br>
+  <span class="heart">୨୧</span> always remember: your life is still blooming <span class="heart">୨୧</span>
+</footer>
+
+</div>
+
+<script>
+let current = 0;
+const pages = document.querySelectorAll('.page');
+const progress = document.getElementById('progress');
+const counter = document.getElementById('counter');
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+
+function showPage(){
+  pages.forEach((page,index)=>{
+    page.classList.toggle('active',index===current);
+  });
+  prev.disabled = current===0;
+  next.textContent = current===pages.length-1 ? 'Back to Start ♡' : 'Next Page →';
+  progress.style.width = ((current+1)/pages.length*100)+'%';
+  counter.textContent = `Page ${current+1} of ${pages.length}`;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function changePage(direction){
+  if(current===pages.length-1 && direction===1){
+    current=0;
+  }else{
+    current=Math.max(0,Math.min(pages.length-1,current+direction));
+  }
+  showPage();
+}
+</script>
+</body>
+</html>
